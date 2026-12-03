@@ -5,15 +5,15 @@
 class Shed < Formula
   desc "CLI and server for managing persistent VM-based dev environments"
   homepage "https://github.com/charliek/shed"
-  version "0.12.0"
+  version "0.13.0"
   license "MIT"
 
   depends_on "vfkit" if OS.mac?
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charliek/shed/releases/download/v0.12.0/shed-homebrew_darwin_amd64.tar.gz"
-      sha256 "41492ead913eb84de989ddc53d961d16536e66bff14419262ee0d5a9cb3802f6"
+      url "https://github.com/charliek/shed/releases/download/v0.13.0/shed-homebrew_darwin_amd64.tar.gz"
+      sha256 "7c0b0460b00d5374145ba9cc9087b0dba349c8da2c078f9fbe00dba01b730107"
 
       define_method(:install) do
         bin.install "shed"
@@ -173,8 +173,8 @@ class Shed < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charliek/shed/releases/download/v0.12.0/shed-homebrew_darwin_arm64.tar.gz"
-      sha256 "8dedb7cf1567a190225032c7f221618a31604413e21a94113721cfff34fe1b18"
+      url "https://github.com/charliek/shed/releases/download/v0.13.0/shed-homebrew_darwin_arm64.tar.gz"
+      sha256 "1e9d20a62c2e76a6dcabb4498fa3ca6e596433ffc789a85418b076bfe998d652"
 
       define_method(:install) do
         bin.install "shed"
@@ -337,8 +337,8 @@ class Shed < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/shed/releases/download/v0.12.0/shed-homebrew_linux_amd64.tar.gz"
-      sha256 "dc47bb33a8788c2d3d551f69761ea4c382b4c6f13e7b069071b940a5dbfde0dc"
+      url "https://github.com/charliek/shed/releases/download/v0.13.0/shed-homebrew_linux_amd64.tar.gz"
+      sha256 "a1ae860bd19f638a5a7ba2f2e4c2d6d8e5c88265ef0eae11f3907a0a98e02c3a"
       define_method(:install) do
         bin.install "shed"
         if OS.mac?
@@ -497,8 +497,8 @@ class Shed < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/shed/releases/download/v0.12.0/shed-homebrew_linux_arm64.tar.gz"
-      sha256 "9e9271de2836dafa64dc627c42f11baadbe9d49462c79840215934a0e6b2be13"
+      url "https://github.com/charliek/shed/releases/download/v0.13.0/shed-homebrew_linux_arm64.tar.gz"
+      sha256 "8540626112d15e62822ee74315e9be17bad08211fa6ade384504126d426d0cda"
       define_method(:install) do
         bin.install "shed"
         if OS.mac?
