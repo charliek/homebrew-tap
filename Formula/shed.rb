@@ -5,15 +5,15 @@
 class Shed < Formula
   desc "CLI and server for managing persistent VM-based dev environments"
   homepage "https://github.com/charliek/shed"
-  version "0.13.0"
+  version "0.14.1"
   license "MIT"
 
   depends_on "vfkit" if OS.mac?
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charliek/shed/releases/download/v0.13.0/shed-homebrew_darwin_amd64.tar.gz"
-      sha256 "7c0b0460b00d5374145ba9cc9087b0dba349c8da2c078f9fbe00dba01b730107"
+      url "https://github.com/charliek/shed/releases/download/v0.14.1/shed-homebrew_darwin_amd64.tar.gz"
+      sha256 "c4486e93787f949604203155978055d098b9af7f8d4ae723fd63d0098b667655"
 
       define_method(:install) do
         bin.install "shed"
@@ -28,7 +28,6 @@ class Shed < Formula
         else
           bin.install "shed-server"
         end
-        bin.install "shed-egress-proxy"
         (etc/"shed").mkpath
         unless (etc/"shed/server.yaml").exist?
           if OS.mac?
@@ -173,8 +172,8 @@ class Shed < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charliek/shed/releases/download/v0.13.0/shed-homebrew_darwin_arm64.tar.gz"
-      sha256 "1e9d20a62c2e76a6dcabb4498fa3ca6e596433ffc789a85418b076bfe998d652"
+      url "https://github.com/charliek/shed/releases/download/v0.14.1/shed-homebrew_darwin_arm64.tar.gz"
+      sha256 "b7ccd416971e4b985425c261bd26e6b9016654db0e68aa10d71b3e3913ebfcb7"
 
       define_method(:install) do
         bin.install "shed"
@@ -189,7 +188,6 @@ class Shed < Formula
         else
           bin.install "shed-server"
         end
-        bin.install "shed-egress-proxy"
         (etc/"shed").mkpath
         unless (etc/"shed/server.yaml").exist?
           if OS.mac?
@@ -337,8 +335,8 @@ class Shed < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/shed/releases/download/v0.13.0/shed-homebrew_linux_amd64.tar.gz"
-      sha256 "a1ae860bd19f638a5a7ba2f2e4c2d6d8e5c88265ef0eae11f3907a0a98e02c3a"
+      url "https://github.com/charliek/shed/releases/download/v0.14.1/shed-homebrew_linux_amd64.tar.gz"
+      sha256 "1a4fb445c02a52f0df0433abdda3ff4ebb67dce46263bddafe713e1b960868c8"
       define_method(:install) do
         bin.install "shed"
         if OS.mac?
@@ -352,7 +350,6 @@ class Shed < Formula
         else
           bin.install "shed-server"
         end
-        bin.install "shed-egress-proxy"
         (etc/"shed").mkpath
         unless (etc/"shed/server.yaml").exist?
           if OS.mac?
@@ -497,8 +494,8 @@ class Shed < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/shed/releases/download/v0.13.0/shed-homebrew_linux_arm64.tar.gz"
-      sha256 "8540626112d15e62822ee74315e9be17bad08211fa6ade384504126d426d0cda"
+      url "https://github.com/charliek/shed/releases/download/v0.14.1/shed-homebrew_linux_arm64.tar.gz"
+      sha256 "4d22033087d4c5d515446f50c2c0229401d09c904019691fcfcda11d982e615c"
       define_method(:install) do
         bin.install "shed"
         if OS.mac?
@@ -512,7 +509,6 @@ class Shed < Formula
         else
           bin.install "shed-server"
         end
-        bin.install "shed-egress-proxy"
         (etc/"shed").mkpath
         unless (etc/"shed/server.yaml").exist?
           if OS.mac?
