@@ -5,21 +5,21 @@
 class Craze < Formula
   desc "Terminal UI for coding agents: cursor-agent, grok, or a built-in agent"
   homepage "https://github.com/charliek/craze"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charliek/craze/releases/download/v0.6.0/craze_darwin_amd64.tar.gz"
-      sha256 "a5f822c7a7a47602e9d8897e98847dd03cd9fe40d7d9014564c61040a1a28874"
+      url "https://github.com/charliek/craze/releases/download/v0.6.1/craze_darwin_amd64.tar.gz"
+      sha256 "5d90f1d15bb5fdd9cbd7f77744d1add8d6b7ba49eb9d357a89eb7b6134331756"
 
       define_method(:install) do
         bin.install "craze"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charliek/craze/releases/download/v0.6.0/craze_darwin_arm64.tar.gz"
-      sha256 "9f370f35dd090fd85640c45d9ace4459ad5c808acbda6fec68c7c53cdda97ca5"
+      url "https://github.com/charliek/craze/releases/download/v0.6.1/craze_darwin_arm64.tar.gz"
+      sha256 "f95d72993aa6817e716567cbd14db964745d750867c4f210874f37fa013d3775"
 
       define_method(:install) do
         bin.install "craze"
@@ -29,15 +29,15 @@ class Craze < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/craze/releases/download/v0.6.0/craze_linux_amd64.tar.gz"
-      sha256 "408f87a201c434dae37e44d4e9ba5ccbff7289ca11cc96d16d7adf894d782e4a"
+      url "https://github.com/charliek/craze/releases/download/v0.6.1/craze_linux_amd64.tar.gz"
+      sha256 "82e25f3002fd4779c1197dcb87d33909428bee65b0095df2883381932f98e803"
       define_method(:install) do
         bin.install "craze"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/craze/releases/download/v0.6.0/craze_linux_arm64.tar.gz"
-      sha256 "239724c1f92ab062a8a3d5995e59ca348231ab836bd52e8955f070ebdcb0a1c0"
+      url "https://github.com/charliek/craze/releases/download/v0.6.1/craze_linux_arm64.tar.gz"
+      sha256 "0748d9c02cfa586954fea3e447bd0f0afb75c37ab8b08786e14fbed269bcec02"
       define_method(:install) do
         bin.install "craze"
       end
