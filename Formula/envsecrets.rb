@@ -5,21 +5,21 @@
 class Envsecrets < Formula
   desc "CLI tool for managing encrypted environment files using GCS and age encryption"
   homepage "https://github.com/charliek/envsecrets"
-  version "0.0.10"
+  version "0.0.11"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charliek/envsecrets/releases/download/v0.0.10/envsecrets_darwin_amd64.tar.gz"
-      sha256 "91a27286f6439cbecff9d898c0193c6281ee784a8accb04d3a7a7acbfdad1201"
+      url "https://github.com/charliek/envsecrets/releases/download/v0.0.11/envsecrets_darwin_amd64.tar.gz"
+      sha256 "728a21113fa5207cf017592aa717b73e7ff8f0b2cd777cdd15c9ecf2d652d38c"
 
       define_method(:install) do
         bin.install "envsecrets"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charliek/envsecrets/releases/download/v0.0.10/envsecrets_darwin_arm64.tar.gz"
-      sha256 "878b51003f26ef009de9b8d04ac20c32cd03dca5fcbe4dce49dda6a92aaf1cec"
+      url "https://github.com/charliek/envsecrets/releases/download/v0.0.11/envsecrets_darwin_arm64.tar.gz"
+      sha256 "e2ada9ba39b20d91e85c9312e18610f6d73c01114dc9c26f9419c3a91060800a"
 
       define_method(:install) do
         bin.install "envsecrets"
@@ -29,15 +29,15 @@ class Envsecrets < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/envsecrets/releases/download/v0.0.10/envsecrets_linux_amd64.tar.gz"
-      sha256 "9f674cb1c7763b693aaf5265ebed690d54386293c223456aae47551ab7642fde"
+      url "https://github.com/charliek/envsecrets/releases/download/v0.0.11/envsecrets_linux_amd64.tar.gz"
+      sha256 "8e9f47a734a90fe9a32cf5100ad2853f4626a0646f80c74d865822e38c2886a8"
       define_method(:install) do
         bin.install "envsecrets"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/envsecrets/releases/download/v0.0.10/envsecrets_linux_arm64.tar.gz"
-      sha256 "845282fca1e1e386c3d8053b9cb0a916173beb16658569bbc2513b8d6337ac75"
+      url "https://github.com/charliek/envsecrets/releases/download/v0.0.11/envsecrets_linux_arm64.tar.gz"
+      sha256 "9b444d37c26622793dbd30df9d7e3bcb12eb46ce59a1dbea52bcc2741df8954d"
       define_method(:install) do
         bin.install "envsecrets"
       end
