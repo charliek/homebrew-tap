@@ -5,21 +5,21 @@
 class Prox < Formula
   desc "Modern process manager for development with API-first design"
   homepage "https://github.com/charliek/prox"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charliek/prox/releases/download/v0.4.0/prox_darwin_amd64.tar.gz"
-      sha256 "a427c644dae90f9e8267571adca7ab292319d5f4608d741195664aebd66e9d61"
+      url "https://github.com/charliek/prox/releases/download/v0.5.0/prox_darwin_amd64.tar.gz"
+      sha256 "53153ccbba0c74f8d2caebdd9edf1cf83bdb0d28371ab3c29567f456f3a155db"
 
       define_method(:install) do
         bin.install "prox"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charliek/prox/releases/download/v0.4.0/prox_darwin_arm64.tar.gz"
-      sha256 "3bf64072a3888c6d8386850512b6004895e6334c786aa63becc659532d4cdbfc"
+      url "https://github.com/charliek/prox/releases/download/v0.5.0/prox_darwin_arm64.tar.gz"
+      sha256 "0f89295a80d58f59aeb1feea6057221216963b0c2676c2bce5a96e1894b5661a"
 
       define_method(:install) do
         bin.install "prox"
@@ -29,15 +29,15 @@ class Prox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/prox/releases/download/v0.4.0/prox_linux_amd64.tar.gz"
-      sha256 "0e6d168fd10d393d45ea0da982aef3acd564f8714a0ed0d6ec8a59cace6e7f12"
+      url "https://github.com/charliek/prox/releases/download/v0.5.0/prox_linux_amd64.tar.gz"
+      sha256 "3c05d80c288ea1a279dcb5fb10b056b0e360f0d9f37726473b8a76551adba076"
       define_method(:install) do
         bin.install "prox"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/prox/releases/download/v0.4.0/prox_linux_arm64.tar.gz"
-      sha256 "d10766276ca1886d4d28756c9a322cf7c48abf156d6841c57099687b3e71adbd"
+      url "https://github.com/charliek/prox/releases/download/v0.5.0/prox_linux_arm64.tar.gz"
+      sha256 "a31d825cc9c52340960bba0716b0df6f3bacc915d3f0d90a6d03fcfd51d54b0d"
       define_method(:install) do
         bin.install "prox"
       end
