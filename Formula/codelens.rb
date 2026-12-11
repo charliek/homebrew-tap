@@ -5,13 +5,13 @@
 class Codelens < Formula
   desc "Analyze JVM codebases (Java & Kotlin) — classes, methods, handlers, and more"
   homepage "https://github.com/charliek/codelens"
-  version "0.0.7"
+  version "0.1.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charliek/codelens/releases/download/v0.0.7/codelens_darwin_amd64.tar.gz"
-      sha256 "68048e47400be5f5448a0d18aef3dc400d26976ee124e28b3f9aa22d4a23d302"
+      url "https://github.com/charliek/codelens/releases/download/v0.1.0/codelens_darwin_amd64.tar.gz"
+      sha256 "62fc1283e815719f48a1a0d541f7b747bb7738590b69b8bcd1ec90efb7e7d8bb"
 
       define_method(:install) do
         bin.install "codelens"
@@ -19,8 +19,8 @@ class Codelens < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charliek/codelens/releases/download/v0.0.7/codelens_darwin_arm64.tar.gz"
-      sha256 "d58829f3bba8afd0288a4ccad6ffd344fee47913cea8ef6697f4795e21bcbc49"
+      url "https://github.com/charliek/codelens/releases/download/v0.1.0/codelens_darwin_arm64.tar.gz"
+      sha256 "6cb6955da948cbdc2be72a6d9361242c1bf59594c74710728ca041818073e78c"
 
       define_method(:install) do
         bin.install "codelens"
@@ -31,16 +31,16 @@ class Codelens < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/codelens/releases/download/v0.0.7/codelens_linux_amd64.tar.gz"
-      sha256 "93c6ec9d5b1d3d3a3fdd9c8530643111bac797379142fbfd7b35f2a0d42a653a"
+      url "https://github.com/charliek/codelens/releases/download/v0.1.0/codelens_linux_amd64.tar.gz"
+      sha256 "42312717c35fcb449f6648b5816aba841211f94008fca20e0daea1982b3b3e63"
       define_method(:install) do
         bin.install "codelens"
         libexec.install "codelens-server-all.jar"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/codelens/releases/download/v0.0.7/codelens_linux_arm64.tar.gz"
-      sha256 "e99f535df83271e678e2cb34e51b4cd1e659adc27032c70ff4c0164d1634341e"
+      url "https://github.com/charliek/codelens/releases/download/v0.1.0/codelens_linux_arm64.tar.gz"
+      sha256 "f43c828e1e96e9e234d78081e599081ee64efdfe5e46811c6430cfd11bd86759"
       define_method(:install) do
         bin.install "codelens"
         libexec.install "codelens-server-all.jar"
@@ -50,13 +50,13 @@ class Codelens < Formula
 
   def caveats
     <<~EOS
-      codelens runs a JDK 21+ server under the hood. Provide a JDK via SDKMAN:
-        sdk install java 21.0.9-amzn
+      codelens runs a JDK 25+ server under the hood. Provide a JDK via SDKMAN:
+        sdk install java 25.0.5.1.2-amzn
       or Homebrew:
-        brew install openjdk@21
-      or point CODELENS_JAVA_HOME / JAVA_HOME at a JDK 21+ home.
+        brew install openjdk@25
+      or point CODELENS_JAVA_HOME / JAVA_HOME at a JDK 25+ home.
 
-      codelens auto-discovers JDKs from SDKMAN and Homebrew (openjdk@21..@25) and
+      codelens auto-discovers JDKs from SDKMAN and Homebrew (openjdk@25..@27) and
       runs the server on the newest it finds. Analyzing a target project may also
       require that project's own JDK (likewise auto-discovered).
 
