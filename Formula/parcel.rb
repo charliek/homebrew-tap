@@ -6,21 +6,21 @@
 class Parcel < Formula
   desc "Publish HTML pages to private, sandboxed Parcel URLs from the command line"
   homepage "https://github.com/charliek/parcel"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charliek/parcel/releases/download/v0.2.2/parcel_darwin_amd64.tar.gz"
-      sha256 "b00ebf14525b8f607ca146ce999d9070d8dc955a1d400d279db5a01c2d986938"
+      url "https://github.com/charliek/parcel/releases/download/v0.2.3/parcel_darwin_amd64.tar.gz"
+      sha256 "8e64b0c4dd3e82248712f6c5ea1559788f4ab373fa1066f3f8cded2bfbaf7a00"
 
       define_method(:install) do
         bin.install "parcel"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charliek/parcel/releases/download/v0.2.2/parcel_darwin_arm64.tar.gz"
-      sha256 "8c53d3eee5388556ab93c188fd313831227f52ba98d2d856ea255a0480acae72"
+      url "https://github.com/charliek/parcel/releases/download/v0.2.3/parcel_darwin_arm64.tar.gz"
+      sha256 "51cf59d6fbdd85102ea9430f10f360682cd16f18fcb6cbfad03c1253f9dd3db9"
 
       define_method(:install) do
         bin.install "parcel"
@@ -30,16 +30,16 @@ class Parcel < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/parcel/releases/download/v0.2.2/parcel_linux_amd64.tar.gz"
-      sha256 "1964093aed22e424333582b0ec2c20b5d79d83bba1d859213d2da88883965df3"
+      url "https://github.com/charliek/parcel/releases/download/v0.2.3/parcel_linux_amd64.tar.gz"
+      sha256 "c74470a0c7978e903bdcaaff34aed62aebdece6487c9fe33b63bf06e158f2ea0"
 
       define_method(:install) do
         bin.install "parcel"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/parcel/releases/download/v0.2.2/parcel_linux_arm64.tar.gz"
-      sha256 "a3246400881f8ef40df1d943ba31669c7a7d7a454cd48d6973cc4d7c36d4a8ce"
+      url "https://github.com/charliek/parcel/releases/download/v0.2.3/parcel_linux_arm64.tar.gz"
+      sha256 "83f0303dd8b64fb0658d99b8224e5f88b5c5a500e35b063cff9fc8454836c045"
 
       define_method(:install) do
         bin.install "parcel"
@@ -51,7 +51,7 @@ class Parcel < Formula
     <<~EOS
       Sign in with:
         parcel login
-      Teach Claude Code, craze and opencode to publish parcels with:
+      Install or refresh the bundled agent skill with:
         parcel skill install
     EOS
   end
