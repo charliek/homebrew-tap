@@ -6,23 +6,23 @@
 class Strix < Formula
   desc "A focused, polished TUI for staging changes and viewing diffs"
   homepage "https://github.com/charliek/strix"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charliek/strix/releases/download/v0.1.1/strix_darwin_amd64.tar.gz"
-      sha256 "6e6b64c5965d19b5e092e09dc2ab637c48bf786e8f9df9ddd1e5eb43d5ff2b81"
+      url "https://github.com/charliek/strix/releases/download/v0.1.2/strix_darwin_amd64.tar.gz"
+      sha256 "f72b1931e40a070bf0537e31829484abde5d92c4b9e3a3cc1a63adc97297b8c0"
 
       define_method(:install) do
         bin.install "strix"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charliek/strix/releases/download/v0.1.1/strix_darwin_arm64.tar.gz"
-      sha256 "65500b76daed0324e58f7cf3c6b7693f62b2fc2a268340b997e2a08b0b672029"
+      url "https://github.com/charliek/strix/releases/download/v0.1.2/strix_darwin_arm64.tar.gz"
+      sha256 "9fd49f50f48a9e5051b423b8fd33378e2bc02a5f8c82b116a18fcba8a0e7f82f"
 
       define_method(:install) do
         bin.install "strix"
@@ -32,16 +32,16 @@ class Strix < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/strix/releases/download/v0.1.1/strix_linux_amd64.tar.gz"
-      sha256 "6842dafa9314709d808ef06c9874e3fcf5fd1830bbec2c5c79ac8036a68b12d0"
+      url "https://github.com/charliek/strix/releases/download/v0.1.2/strix_linux_amd64.tar.gz"
+      sha256 "5203da54b5ca15a3827523f4596299c8da8c5a8a44c4c90271199fa8562edf15"
 
       define_method(:install) do
         bin.install "strix"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charliek/strix/releases/download/v0.1.1/strix_linux_arm64.tar.gz"
-      sha256 "e1fa025279a422ce229fe70079a30263febb568f69397e849cd8674c487b053e"
+      url "https://github.com/charliek/strix/releases/download/v0.1.2/strix_linux_arm64.tar.gz"
+      sha256 "9b1525bc4b7a5c0fd6b165e6e7a90280611ee3087b0c6be0f9866e15c911610f"
 
       define_method(:install) do
         bin.install "strix"
